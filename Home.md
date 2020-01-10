@@ -24,3 +24,7 @@ The gameplay will be traditional UNO
  - You can now select the number of players (2 - 8)
  - You can change the player's name now!
  - Made console prints neater
+
+### January 9th, 2020 - UNO!
+ - Added way to actually win the game
+ - Added the un-added special cards(Plus Two, Plus Four, Reverse)
