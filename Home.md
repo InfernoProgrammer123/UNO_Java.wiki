@@ -13,4 +13,14 @@ The gameplay will be traditional UNO
  - Started working on the project, we'll see where this goes
  - I started off with the console edition because that would be easier
  - Once I've got the whole game down I'll start working on the Graphical Edition
- - Hopefully the game will have 4 players
+
+### January 8th, 2020 - Holy cow it works!?
+ - Started the actual gameplay
+ - Added skip and wild card(you can select the color of the card)
+ - There are four players that can be human or ai, you can dictate whether each one is human or ai
+
+### January 9th, 2020 - Hey my name is...
+ - Did a bit of debugging
+ - You can now select the number of players (2 - 8)
+ - You can change the player's name now!
+ - Made console prints neater
